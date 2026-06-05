@@ -9,3 +9,7 @@ obj/
 
 # Publish
 publish/
+
+# Database files
+*.db
+*.sqlite

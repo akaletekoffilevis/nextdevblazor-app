@@ -1,35 +1,45 @@
+# NextDev Blazor App — Dan Kassawoua
 
-# Installation et exécution de ce projet Blazor *nextdevblazor-app*
+Application Blazor WebAssembly .NET 9 — Site vitrine pour le groupe **Dan Kassawoua** (MSA Niger — NextDev).
 
-## 1. Prérequis techniques
-Avant toute chose, vérifier que l’environnement est conforme.
-### Outils requis
-- **.NET SDK 9** 
-- **Git**
-- **IDE recommandé** : Visual Studio 2022+ ou VS Code
+## Pages
 
-### Vérification
+| Route | Description |
+|---|---|
+| `/` | Accueil — présentation du programme NextDev |
+| `/Team` | Liste des membres de l'équipe |
+| `/Team/Detail/{ID}` | Fiche détaillée d'un membre |
+
+## Données
+
+Les données des membres sont chargées depuis un fichier JSON statique (`wwwroot/Data/TeamMembersData.json`).
+
+## Prérequis
+
+- [.NET 9.0 SDK](https://dotnet.microsoft.com/download/dotnet/9.0)
+
+## Utilisation
+
 ```bash
-dotnet --version
-git --version
-```
-
-## 2. Récupération du projet
-Cloner le dépôt GitHub :
-```bash
-git clone https://github.com/akaletekoffilevis/nexdevblazor-app.git
-cd nextdevblazor-app
-```
-
-## 3.Restauration des dépendances
-Exécuter à la racine du projet :
-```bash
-dotnet restore
-```
-
-
-
-## 4.Lancer l’application
-```bash ou cmd
 dotnet run
+```
+
+## Structure
+
+```
+├── Program.cs
+├── App.razor
+├── Models/TeamMember.cs
+├── Pages/
+│   ├── Home.razor
+│   ├── Team.razor
+│   └── Detail.razor
+├── Layout/
+│   ├── MainLayout.razor
+│   └── NavMenu.razor
+└── wwwroot/
+    ├── index.html
+    ├── css/app.css
+    ├── Data/TeamMembersData.json
+    └── images/
 ```
