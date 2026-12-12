@@ -43,3 +43,7 @@ dotnet run
     ├── Data/TeamMembersData.json
     └── images/
 ```
+
+## Licence
+
+DistribuÃ© sous licence **MIT**. Voir le fichier [LICENSE](LICENSE).
